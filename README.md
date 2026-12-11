@@ -1,4 +1,14 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ORVENE Eyewear
+
+ORVENE Eyewear is an interactive eyewear storefront demo built with Next.js. Visitors can explore glasses collections, view frames in a 3D optical studio, and try a shopping flow from product search to a demo order confirmation.
+
+## What you can try
+
+- Explore the interactive 3D Optical Studio and campaign showcases.
+- Browse collections, search for frames, and open product details.
+- Add frames to the shopping bag, change quantities, and try demo checkout.
+
+Checkout generates a sample order reference in the browser. Payment processing and order fulfillment would require a separate integration.
 
 ## Getting Started
 
@@ -16,7 +26,7 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+You can start editing the page by modifying `src/app/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
