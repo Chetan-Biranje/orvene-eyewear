@@ -45,6 +45,16 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 
+## Local storefront smoke check
+
+After [Getting Started](#getting-started), use a fresh browser tab and sample data.
+
+1. Open the home page and check that the campaign content and navigation render without an error overlay.
+2. Browse a collection. Copy a visible frame name into search and open the matching result. Check that the product name matches.
+3. Use browser Back to return to the catalog, then use site navigation to reach the home page. Repeat at mobile width and check that the menu closes after selection.
+
+Report the route, browser, viewport and first unexpected result. No payment details are needed.
+
 ## First contribution
 
 Read the [contribution guide](CONTRIBUTING.md) and start with [this documentation issue](https://github.com/Chetan-Biranje/orvene-eyewear/issues/1). See [LICENSE](LICENSE) for Apache 2.0 and [NOTICE](NOTICE) for attribution.
